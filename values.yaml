@@ -1,0 +1,7 @@
+replicaCount: 2
+image:
+  repository: registry.opensuse.org/opensuse/bci/python
+  tag: 3.11
+service:
+  port: 80
+
